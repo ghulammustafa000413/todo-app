@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --surface: #ffffff;
+  --primary: #0d9689;
+  --primary-hover: #0f756d;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+/* Subtle gradient background utility */
+.bg-gradient-subtle {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 50%, #ecfeff 100%);
+}
+
+/* Smooth focus ring for accessibility */
+input:focus, button:focus {
+  outline: none;
+}
